@@ -1,0 +1,1 @@
+Principio de programacion SOLID **OpenExtension_ClosedModifiqued** (Abierto a la extension y cerrado a la modificacion) implementado en un sistema de empleados en donde se abre la extension a agregar empleados sin la necesidad de estar modificando el codigo.
